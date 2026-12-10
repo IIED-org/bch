@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "20093a260262d7ad1490d10c305bf946",
+    "content-hash": "d411d6c7260a64a66a52d0b029dc5042",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -7549,20 +7549,20 @@
         },
         {
             "name": "drupal/publication_date",
-            "version": "3.1.0",
+            "version": "3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/publication_date.git",
-                "reference": "3.1.0"
+                "reference": "3.2.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/publication_date-3.1.0.zip",
-                "reference": "3.1.0",
-                "shasum": "bc01de1c29b5e47c75aef2df314f4fbdb380735d"
+                "url": "https://ftp.drupal.org/files/projects/publication_date-3.2.0.zip",
+                "reference": "3.2.0",
+                "shasum": "306b4dc4694f4ee2c7064028ca336b37097431a9"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "require-dev": {
                 "drupal/feeds": "^3.0",
@@ -7571,8 +7571,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.1.0",
-                    "datestamp": "1759422707",
+                    "version": "3.2.0",
+                    "datestamp": "1788875249",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -7622,7 +7622,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/publication_date",
                 "issues": "https://drupal.org/project/issues/publication_date"
-            }
+            },
+            "published-time": "2026-09-08T13:42:46+00:00"
         },
         {
             "name": "drupal/purge",
