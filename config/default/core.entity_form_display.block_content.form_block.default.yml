@@ -8,7 +8,7 @@ dependencies:
     - field.field.block_content.form_block.field_image
   module:
     - media_library
-    - text
+    - text_with_summary
 id: block_content.form_block.default
 targetEntityType: block_content
 bundle: form_block
