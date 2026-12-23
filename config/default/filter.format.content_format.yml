@@ -48,7 +48,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<br> <p> <h2> <h3> <h4> <h5> <h6> <strong> <em> <blockquote> <a href data-entity-type data-entity-uuid data-entity-substitution> <ul> <ol reversed start> <li> <drupal-media data-entity-type data-entity-uuid alt data-view-mode data-caption data-align>'
+      allowed_html: '<a href data-entity-type data-entity-uuid data-entity-substitution> <blockquote> <br> <drupal-media data-entity-type data-entity-uuid alt data-view-mode data-caption data-align> <em> <h2> <h3> <h4> <h5> <h6> <li> <ol reversed start> <p> <strong> <ul>'
       filter_html_help: false
       filter_html_nofollow: false
   filter_htmlcorrector:
@@ -77,6 +77,7 @@ filters:
     weight: 0
     settings:
       title: false
+      media_substitution: metadata
   media_embed:
     id: media_embed
     provider: media
